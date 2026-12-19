@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # poliwangi_academic_dashboard
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# poliwangi_academic_dashboard
+>>>>>>> dad16ab54333a7372def65b63df6f1ac224b7e1c
