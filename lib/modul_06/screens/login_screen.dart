@@ -1,0 +1,1 @@
+enum StatusAuth { memeriksa, keluar, memproses, masuk, gagal }
